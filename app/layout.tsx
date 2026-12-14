@@ -1,35 +1,23 @@
-import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque } from "next/font/google";
+
+import type { Metadata } from "next";
 import "./globals.css";
 
-const head = Bricolage_Grotesque({
-  subsets: ["latin"],
-  weight: ["600", "800"],
-  variable: "--font-head",
-  display: "swap",
-});
-
 export const metadata: Metadata = {
-  title:
-    "Emmy Web Studio – Websites for schools, churches, hotels and real estate in Nigeria",
+  title: "Emmy Web Studio | Professional Web Development",
   description:
-    "Abuja web developer building fast websites and management systems for schools, churches, hotels, real estate firms and cooperatives.",
-};
-
-export const viewport: Viewport = {
-  width: "device-width",
-  initialScale: 1,
-  viewportFit: "cover",
+    "Emmy Web Studio builds modern websites, web applications, and digital solutions for businesses.",
 };
 
 export default function RootLayout({
   children,
-}: {
+}: Readonly<{
   children: React.ReactNode;
-}) {
+}>) {
   return (
-    <html lang="en" className={head.variable}>
-      <body>{children}</body>
+    <html lang="en">
+      <body className="antialiased">
+        {children}
+      </body>
     </html>
   );
 }
