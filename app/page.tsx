@@ -9,21 +9,28 @@ import {
   steps,
   stack,
 } from "@/site.config";
+import "./globals.css";
 
-const quote = wa("Hello Admin, I’d like a website quote.");
+const quote = wa(
+  "Hello Revotech Digital Technologies, I’d like a website quote."
+);
 
 export default function Home() {
   return (
     <>
       <header className="site-header">
-        <div className="wrap bar">
-          <a className="brand" href="#top" aria-label="EmmyWebStudio home">
-            <img
-              src="/images/emmy-web-studio-logo.png"
-              alt="EmmyWebStudio - Design, Develop, Grow"
-              className="brand-logo"
-            />
-          </a>
+  <div className="wrap bar">
+    <a
+      className="brand"
+      href="#top"
+      aria-label="Revotech Digital Technologies home"
+    >
+      <img
+        src="/images/revotech-logo.PNG"
+        alt="Revotech Digital Technologies"
+        className="brand-logo"
+      />
+    </a>
 
           <nav aria-label="Main">
             <a href="#about">About Us</a>
@@ -31,12 +38,18 @@ export default function Home() {
             <a href="#work">Portfolio</a>
             <a href="#prices">Prices</a>
             <a href="#process">Process</a>
-            <a className="btn" href={quote} target="_blank" rel="noopener noreferrer">
+            <a
+              className="btn"
+              href={quote}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Let's Talk <span>↗</span>
             </a>
           </nav>
         </div>
       </header>
+
 
       <main id="top">
         {/* HERO */}
@@ -325,7 +338,7 @@ export default function Home() {
 
                   <a
                     className={`btn${p.featured ? "" : " alt"}`}
-                    href={wa(`Hello Admin, I’m interested in the ${p.name} package. Please provide more information.`)}
+                    href={wa(`Hello Revotech Digital Technologies, I’m interested in the ${p.name} package. Please provide more information.`)}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -356,7 +369,7 @@ export default function Home() {
                 </ul>
               </div>
 
-              <a className="btn" href={wa("Hello Admin, please tell me about your website hosting and maintenance plans.")} target="_blank" rel="noopener noreferrer">
+              <a className="btn" href={wa("Hello Emmanuel, please tell me about your website hosting and maintenance plans.")} target="_blank" rel="noopener noreferrer">
                 Explore Care Plans <span>↗</span>
               </a>
             </div>
@@ -436,7 +449,7 @@ export default function Home() {
                   Request a Free Quote <span>↗</span>
                 </a>
 
-                <a className="btn alt" href={wa("Hello Admin, I would like to chat with your team.")} target="_blank" rel="noopener noreferrer">
+                <a className="btn alt" href={wa("Hello Emmanuel, I would like to chat with your team.")} target="_blank" rel="noopener noreferrer">
                   Chat With Our Team
                 </a>
 
@@ -450,19 +463,50 @@ export default function Home() {
       </main>
 
       {/* FOOTER */}
-      <footer>
-        <div className="wrap">
-          <span>© {site.year} {site.name}, {site.city}</span>
-
-          <span>
-            <a href={site.github} target="_blank" rel="noopener noreferrer">GitHub</a>
-            {" · "}
-            <a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          </span>
-
-          <p>Professional Service. Reliable Technology. Results That Matter.</p>
+      
+<footer>
+  <div className="wrap">
+    <div className="flex flex-col items-center gap-4 py-8 text-center">
+      <div className="flex items-center gap-3">
+        <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-700 text-xl font-extrabold text-white">
+          R
         </div>
-      </footer>
+
+        <div className="text-left">
+          <h3 className="text-lg font-bold text-white">
+            Revotech
+          </h3>
+          <p className="text-xs tracking-widest text-gray-400">
+            DIGITAL TECHNOLOGIES
+          </p>
+        </div>
+      </div>
+
+      <p className="text-sm text-gray-400">
+        Innovative Digital Solutions for a Connected World.
+      </p>
+
+      <div className="flex gap-5 text-sm">
+        <a href={site.github} target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+        <a href={site.linkedin} target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
+      </div>
+
+      <p className="text-xs text-gray-400">
+        © {new Date().getFullYear()} Revotech Digital Technologies.
+        All rights reserved.
+      </p>
+
+      <p className="text-xs text-gray-500">
+        Professional Service. Reliable Technology. Results That Matter.
+      </p>
+    </div>
+  </div>
+</footer>
+
     </>
   );
 }
