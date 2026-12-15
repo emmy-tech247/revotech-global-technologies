@@ -464,46 +464,41 @@ export default function Home() {
 
       {/* FOOTER */}
       
-<footer>
-  <div className="wrap">
-    <div className="flex flex-col items-center gap-4 py-8 text-center">
-      <div className="flex items-center gap-3">
-        <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-700 text-xl font-extrabold text-white">
-          R
-        </div>
+<footer className="site-footer">
+  <div className="footer-container">
 
-        <div className="text-left">
-          <h3 className="text-lg font-bold text-white">
-            Revotech
-          </h3>
-          <p className="text-xs tracking-widest text-gray-400">
-            DIGITAL TECHNOLOGIES
-          </p>
-        </div>
+    <div className="footer-brand">
+      <div className="footer-logo">R</div>
+      <div className="footer-brand-name">
+        <h2>Revotech</h2>
+        <span>DIGITAL TECHNOLOGIES</span>
       </div>
+    </div>
 
-      <p className="text-sm text-gray-400">
-        Innovative Digital Solutions for a Connected World.
-      </p>
+    <p className="footer-description">
+      Innovative Digital Solutions for a Connected World.
+    </p>
 
-      <div className="flex gap-5 text-sm">
-        <a href={site.github} target="_blank" rel="noopener noreferrer">
-          GitHub
-        </a>
-        <a href={site.linkedin} target="_blank" rel="noopener noreferrer">
-          LinkedIn
-        </a>
-      </div>
+    <div className="footer-socials">
+      <a href="https://github.com/emmy-tech247" target="_blank" rel="noreferrer">
+        GitHub
+      </a>
 
-      <p className="text-xs text-gray-400">
-        © {new Date().getFullYear()} Revotech Digital Technologies.
-        All rights reserved.
-      </p>
+      <a href="https://www.linkedin.com/in/emmanuel-alao-9a20b718a"
+         target="_blank" rel="noreferrer">
+        LinkedIn
+      </a>
+    </div>
 
-      <p className="text-xs text-gray-500">
+    <div className="footer-divider"></div>
+
+    <div className="footer-bottom">
+      <p>© 2026 Revotech Digital Technologies. All rights reserved.</p>
+      <p className="footer-tagline">
         Professional Service. Reliable Technology. Results That Matter.
       </p>
     </div>
+
   </div>
 </footer>
 
