@@ -972,6 +972,7 @@ footer .wrap {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  text-align: center;
   flex-wrap: wrap;
   gap: 12px;
 }
