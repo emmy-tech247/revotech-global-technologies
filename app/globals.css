@@ -1170,3 +1170,12 @@ footer p {
     animation-duration: .01ms !important;
   }
 }
+
+/* Revotech Digital Technologies Logo */
+/* Revotech Digital Technologies Logo */
+.brand-logo {
+  display: block;
+  width: 450px;
+  height: 300px;
+  object-fit: contain;
+}
