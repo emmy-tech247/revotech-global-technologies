@@ -1178,4 +1178,5 @@ footer p {
   width: 450px;
   height: 300px;
   object-fit: contain;
+  margin-right: auto;
 }
